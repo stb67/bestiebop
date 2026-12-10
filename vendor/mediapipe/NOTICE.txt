@@ -1,0 +1,1 @@
+MediaPipe Tasks Vision 1.2.3 (Apache-2.0), models from Google MediaPipe (Apache-2.0).
